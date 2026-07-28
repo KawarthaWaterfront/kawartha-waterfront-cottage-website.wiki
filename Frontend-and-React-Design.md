@@ -1,4 +1,4 @@
 # Pages
-[text](#Home)
+[](#Home)
 ## Home 
 ## IGuide (3D tour)
